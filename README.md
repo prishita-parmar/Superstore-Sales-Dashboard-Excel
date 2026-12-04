@@ -8,7 +8,7 @@
 
 1. [Project Overview](#project-overview)
 2. [Objective](#objective)
-3. [Problem Statement - What Are We Solving?](#problem-statement---what-are-we-solving)
+3. [Problem Statement](#problem-statement)
 4. [Tools Used](#tools-used)
 5. [Dataset Description](#dataset-description)
 6. [Data Cleaning & Preparation](#data-cleaning--preparation)
@@ -34,7 +34,7 @@ The aim is not only a clear dashboard but an evidence-backed explanation of wher
 - Build an interactive dashboard with PivotTables, Pivot Charts, linked charts and slicers.
 - Find at least one actionable insight that explains why profit behaves as it does.
 
-## Problem Statement - What Are We Solving?
+## Problem Statement
 
 Sales are growing, but revenue alone does not show whether the business is healthy. This project answers:
 
